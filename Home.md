@@ -32,7 +32,7 @@ then save it.
         That will start the server on ```Port 5000```, 
   - Refer ```ScreenShots/1.png```
     <br>
-      <img height= "200 px" width= "400 px" scale= "100%" border-style= "solid" src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/1.png" />
+      <img height= "200 px" width= "400 px" scale= "100%" border-style= "double" src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/1.png" />
     <br>
 * 21: Terminal: ```cd server```
 * 22: Terminal: ```mkdir routes```
