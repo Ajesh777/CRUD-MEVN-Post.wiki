@@ -45,11 +45,11 @@ then save it.
   - Install ```Postman`` & follow folder/file:
     1. ```ScreenShots/2.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/2.png" height= "200" width= "400">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/2.png" height= "400" width= "600">
        <br>
     1. ```ScreenShots/3.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/3.png" height= "200" width= "400">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/3.png" height= "400" width= "600">
        <br>
     1. ```ScreenShots/4.png```
        <br>
