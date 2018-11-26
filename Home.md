@@ -45,7 +45,7 @@ then save it.
   - Install ```Postman`` & follow folder/file:
     1. ```ScreenShots/2.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/2.png" height= "400" width= "600">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/2.png" height= "300" width= "900">
        <br>
     1. ```ScreenShots/3.png```
        <br>
@@ -57,15 +57,15 @@ then save it.
        <br>
     1. ```ScreenShots/5.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/5.png" height= "200" width= "400">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/5.png" height= "300" width= "900">
        <br>
     1. ```ScreenShots/6.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/6.png" height= "200" width= "400">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/6.png" height= "300" width= "900">
        <br>
     1. ```ScreenShots/7.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/7.png" height= "200" width= "400">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/7.png" height= "300" width= "900">
        <br>
 * 40: Terminal: ```npm i -g @vue/cli```
 * 41: Terminal: ```posts/touch .gitignore```
@@ -86,7 +86,7 @@ then save it.
 * 52.1: Client will be on ```localhost:8080```,
   - follow folder/file: ```ScreenShots/8.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/8.png" height= "200" width= "400">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/8.png" height= "300" width= "900">
        <br>
 * 52.2: Terminal: ```git commit -am 'Initial Frontend Created'```
 * 52.3: Terminal: ```git push -u origin master```
