@@ -59,7 +59,7 @@ then save it.
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/5.png" height= "200" width= "400">
        <br>
-    1.  ```ScreenShots/6.png```
+    1. ```ScreenShots/6.png```
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/6.png" height= "200" width= "400">
        <br>
