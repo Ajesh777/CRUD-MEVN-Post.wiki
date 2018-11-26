@@ -44,11 +44,29 @@ then save it.
 * 30: Go to ```./server/api/posts.js``` & follow the ```comments 31-39```
   - Install ```Postman`` & follow folder/file:
     1. ```ScreenShots/2.png```
+       <br>
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/2.png" height= "200" width= "400">
+       <br>
     1.  ```ScreenShots/3.png```
+       <br>
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/3.png" height= "200" width= "400">
+       <br>
     1.  ```ScreenShots/4.png```
+       <br>
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/4.png" height= "200" width= "400">
+       <br>
     1.  ```ScreenShots/5.png```
+       <br>
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/5.png" height= "200" width= "400">
+       <br>
     1.  ```ScreenShots/6.png```
+       <br>
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/6.png" height= "200" width= "400">
+       <br>
     1.  ```ScreenShots/7.png```
+       <br>
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/7.png" height= "200" width= "400">
+       <br>
 * 40: Terminal: ```npm i -g @vue/cli```
 * 41: Terminal: ```posts/touch .gitignore```
 * 42: Go to ```.gitignore``` & put files to be ignored.
@@ -67,6 +85,9 @@ then save it.
 * 51: Terminal: ```npm run serve```
 * 52.1: Client will be on ```localhost:8080```,
   - follow folder/file: ```ScreenShots/8.png```
+       <br>
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/8.png" height= "200" width= "400">
+       <br>
 * 52.2: Terminal: ```git commit -am 'Initial Frontend Created'```
 * 52.3: Terminal: ```git push -u origin master```
  
