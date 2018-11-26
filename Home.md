@@ -49,7 +49,7 @@ then save it.
 ---
 
 * 46: Go to ```client/src/components/```
-* 47: change ```HelloWorld.vue``` to ```ostComponent.vue```
+* 47: change ```HelloWorld.vue``` to ```PostComponent.vue```
 * 48: Go to ```client/src/App.vue```
 * 49: change all ```HelloWorld``` to ```PostComponent``` & Save all.
 * 50: Terminal: ```cd client```
