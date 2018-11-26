@@ -120,10 +120,12 @@ keypress ```ctr+c``` to stop Client]
 * 80: Terminal: ```heroku create```
 * 81: Terminal: ```heroku open```
 * 82: grab the heroku repository
-* 83: Terminal: ```heroku git:remote -a stormy-everglades-33297```
+* 83: Terminal: ```heroku git:remote -a crud-mevn-post```
 * 84: Terminal: ```git status```
 * 85: Terminal: ```git push heroku master```
 * 86: Terminal: ```heroku open```
+
+>Visit the live site @ https://crud-mevn-post.herokuapp.com/
 
 >Done with production ready Heroku CRUD-MEVN-Post App, Hope I was able to help you with basics of MEVN stack.
 ---
