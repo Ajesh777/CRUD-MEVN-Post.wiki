@@ -65,7 +65,7 @@ then save it.
        <br>
     1. ```ScreenShots/7.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/7.png" height= "300" width= "900">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/7.png" height= "600" width= "900">
        <br>
 * 40: Terminal: ```npm i -g @vue/cli```
 * 41: Terminal: ```posts/touch .gitignore```
@@ -86,7 +86,7 @@ then save it.
 * 52.1: Client will be on ```localhost:8080```,
   - follow folder/file: ```ScreenShots/8.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/8.png" height= "300" width= "900">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/8.png" height= "600" width= "900">
        <br>
 * 52.2: Terminal: ```git commit -am 'Initial Frontend Created'```
 * 52.3: Terminal: ```git push -u origin master```
