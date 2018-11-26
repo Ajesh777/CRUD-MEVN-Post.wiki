@@ -56,4 +56,4 @@ then save it.
 * 51: Terminal: ```npm run serve```
 * 52.1: Client will be on ```localhost:8080```
 * 52.2: Terminal: ```git commit -am 'Initial Frontend Created'```
-* 53.3: Terminal: ```git push -u origin master```
+* 52.3: Terminal: ```git push -u origin master```
