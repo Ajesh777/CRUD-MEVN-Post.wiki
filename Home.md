@@ -49,7 +49,7 @@ then save it.
        <br>
     1. ```ScreenShots/3.png```
        <br>
-        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/3.png" height= "400" width= "800">
+        <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/3.png" height= "400" width= "900">
        <br>
     1. ```ScreenShots/4.png```
        <br>
