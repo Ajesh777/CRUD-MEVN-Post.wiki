@@ -30,7 +30,10 @@ then save it.
 * 19:  Terminal: ```cd ..```
 * 20: Terminal: ```npm run dev```
         That will start the server on ```Port 5000```, 
-  - Refer folder/file: ```ScreenShots/1.png```
+  - Refer ```ScreenShots/1.png```
+    <br>
+      <img height= "700" src="/ScreenShots/1.png" />
+    <br>
 * 21: Terminal: ```cd server```
 * 22: Terminal: ```mkdir routes```
 * 23: Terminal: ```cd routes```
