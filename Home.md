@@ -47,15 +47,15 @@ then save it.
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/2.png" height= "200" width= "400">
        <br>
-    1.  ```ScreenShots/3.png```
+    1. ```ScreenShots/3.png```
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/3.png" height= "200" width= "400">
        <br>
-    1.  ```ScreenShots/4.png```
+    1. ```ScreenShots/4.png```
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/4.png" height= "200" width= "400">
        <br>
-    1.  ```ScreenShots/5.png```
+    1. ```ScreenShots/5.png```
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/5.png" height= "200" width= "400">
        <br>
@@ -63,7 +63,7 @@ then save it.
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/6.png" height= "200" width= "400">
        <br>
-    1.  ```ScreenShots/7.png```
+    1. ```ScreenShots/7.png```
        <br>
         <img src="https://github.com/Ajesh777/CRUD-MEVN-Post/blob/master/ScreenShots/7.png" height= "200" width= "400">
        <br>
