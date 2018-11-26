@@ -1,5 +1,5 @@
 # Welcome to the CRUD-MEVN-Post wiki!
-```
+
 | CRUD | MEVN | SPA | Post |
 | Mongo Db | Express | Vue | Node | npm |
 | Create | Read | Update | Delete |
@@ -18,13 +18,17 @@
     "dev": "nodemon server/index.js"
 ```
 then save it.
+
+>Creating Server or Backend
+---
+
 * 6: Terminal: ```mkdir server```
 * 7: Terminal: ```cd server```
 * 8: Terminal: ```touch index.js```
 * 9: Go to ```./server/index.js``` & follow the ```comments 13 - 18```
 * 19:  Terminal: ```cd ..```
 * 20: Terminal: ```npm run dev```
-        That will start the server on Port 5000
+        That will start the server on ```Port 5000```
 * 21: Terminal: ```cd server```
 * 22: Terminal: ```mkdir routes```
 * 23: Terminal: ```cd routes```
@@ -37,5 +41,18 @@ then save it.
 * 41: Terminal: ```posts/touch .gitignore```
 * 42: Go to ```.gitignore``` & put files to be ignored.
 * 43: Terminal: ```vue create client```
-* 44: Terminal: ```git init```
-* 45: ```git add .``` && ```git commit -m 'Initial Backend Created'```
+* 44: Terminal: ```git commit -am 'Initial Backend Created'```
+* 45.1: Terminal: ```git push -u origin master```
+
+>Creating Client or Frontend
+---
+
+* 46: Go to ```client/src/components/```
+* 47: change ```HelloWorld.vue``` to ```ostComponent.vue```
+* 48: Go to ```client/src/App.vue```
+* 49: change all ```HelloWorld``` to ```PostComponent``` & Save all.
+* 50: Terminal: ```cd client```
+* 51: Terminal: ```npm run serve```
+* 52.1: Client will be on ```localhost:8080```
+* 52.2: Terminal: ```git commit -am 'Initial Frontend Created'```
+* 53.3: Terminal: ```git push -u origin master```
